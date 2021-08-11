@@ -1,1 +1,1 @@
-Welcome to the gavi_vimc_cholera wiki!
+Welcome to the gavi_vimc_cholera wiki! This site will cover things you may need to know to run the cholera vaccination campaign model on the "idmodeling" server. In the future, we will create some functions that can automatically check the setup of the model for you instead of asking you to initialize everything and troubleshoot it all manually. Stay tuned! 

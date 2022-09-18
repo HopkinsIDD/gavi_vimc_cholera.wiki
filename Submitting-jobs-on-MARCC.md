@@ -53,12 +53,12 @@ Take the default campaign scenario with district-level estimate as an example:
 cd /data/aazman1/$USER/gavi-modeling/gavi_vimc_cholera/sbatch_scripts/surveillance_project/formal_run/gen_incid
 sbatch gen_incid.sh
 ```
-
+After it's done, run: 
 ```
 cd /data/aazman1/$USER/gavi-modeling/gavi_vimc_cholera/sbatch_scripts/surveillance_project/formal_run/run_model_campaign_default
 sbatch run_model_campaign_default_marcc.sh
 ```
-
+Likewise, you can use `sqme` to check the progress and open up the output log `slurm-<job-id>.out` to check for errors. 
 
 
 

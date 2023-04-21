@@ -1,1 +1,1 @@
-This site will cover the technical things you may need to know to run both models (the GAVI-VIMC Core Project model and the Surveillance Value study model) on a local machine, on the `idmodeling` server, or on the ARCH clusters (Rockfish). 
+This site will cover the technical things you may need to know to run both models (the GAVI-VIMC Core Project model and the Surveillance Value study model) on a local machine, on the JHU "idmodeling" server, or on the ARCH clusters (Rockfish). 

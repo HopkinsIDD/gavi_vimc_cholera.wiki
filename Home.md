@@ -1,1 +1,1 @@
-This site will cover things you may need to know to run the cholera vaccination campaign model on the `idmodeling` server. In the future, we will create some functions that can automatically check the setup of the model for you instead of asking you to initialize everything and troubleshoot it all manually. Stay tuned! 
+This site will cover the technical things you may need to know to run both models (the GAVI-VIMC Core Project model and the Surveillance Value study model) on a local machine, on the `idmodeling` server, or on the ARCH clusters (Rockfish). 
